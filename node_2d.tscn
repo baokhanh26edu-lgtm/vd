@@ -1,9 +1,0 @@
-[gd_scene format=3 uid="uid://3aipodvw5c81"]
-
-[node name="Node2D" type="Node2D"]
-
-[node name="Sprite2D" type="Sprite2D" parent="."]
-
-[node name="Sprite2D" type="Sprite2D" parent="Sprite2D"]
-
-[node name="Sprite2D2" type="Sprite2D" parent="."]
